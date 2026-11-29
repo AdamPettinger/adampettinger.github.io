@@ -1,5 +1,4 @@
 # Website
-- Update icons and header text
 - Transfer pettinger.rocks website content to this template
 - Set this pages repo to use pettinger.rocks domain
 - Add content:
@@ -16,9 +15,3 @@
   - Research
     - Add some info about RAD stuff?
   - Link to all papers?
-
-# Resume
-- PhD Committee
-- Papers:
-  - See whats on there already
-- Update RAD section for more chief engineering focus
