@@ -2462,32 +2462,16 @@ input::-moz-focus-inner {
     position  : absolute;
 }
 
-.header__social .ss-facebook a::after {
-    background-image : url(../images/icons/social/icon-facebook.svg);
+.header__social .ss-email a::after {
+    background-image : url(../images/icons/icon-mail.svg);
 }
 
-.header__social .ss-twitter a::after {
-    background-image : url(../images/icons/social/icon-twitter.svg);
+.header__social .ss-linkedin a::after {
+    background-image : url(../images/icons/social/InBug-White.png);
 }
 
-.header__social .ss-dribbble a::after {
-    background-image : url(../images/icons/social/icon-dribbble.svg);
-}
-
-.header__social .ss-behance a::after {
-    background-image : url(../images/icons/social/icon-behance.svg);
-}
-
-.header__social .ss-instagram a::after {
-    background-image : url(../images/icons/social/icon-instagram.svg);
-}
-
-.header__social .ss-pinterest a::after {
-    background-image : url(../images/icons/social/icon-pinterest.svg);
-}
-
-.header__social .ss-rss a::after {
-    background-image : url(../images/icons/social/icon-rss.svg);
+.header__social .ss-github a::after {
+    background-image : url(../images/icons/social/GitHub_Invertocat_White.svg);
 }
 
 /* ------------------------------------------------------------------- 
