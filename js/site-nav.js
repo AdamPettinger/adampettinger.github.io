@@ -12,7 +12,7 @@ class SiteNav extends HTMLElement {
                         <ul class="sub-menu">
                         <li><a href="/category.html">Volleyball</a></li>
                         <li><a href="/category.html">Creating</a></li>
-                        <li><a href="/category.html">Baking</a></li>
+                        <li><a href="/baking.html">Baking</a></li>
                         </ul>
                     </li>
                     <li><a href="/category.html" title="">Life</a></li>

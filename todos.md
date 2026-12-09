@@ -9,9 +9,6 @@
     - Workbench
     - Christina wall art
     - Laundry shelf
-  - Recipes:
-    - Check for new recipes I have
-    - Potentially move all formatting to HTML for website
   - Research
     - Add some info about RAD stuff?
   - Link to all papers?
