@@ -6,7 +6,7 @@ class SiteNav extends HTMLElement {
                 <ul class="header__nav">
                     <li><a href="/index.html" title="">Home</a></li>
                     <li><a href="/page-cv.html" title="">CV</a></li>
-                    <li><a href="/examples/styles.html" title="">Research</a></li>
+                    <li><a href="/category.html" title="">Research</a></li>
                     <li class="has-children">
                         <a href="#0" title="">Hobbies</a>
                         <ul class="sub-menu">
@@ -15,7 +15,7 @@ class SiteNav extends HTMLElement {
                         <li><a href="/category.html">Baking</a></li>
                         </ul>
                     </li>
-                    <li><a href="/examples/styles.html" title="">Life</a></li>
+                    <li><a href="/category.html" title="">Life</a></li>
                 </ul> <!-- end header__nav -->
 
                 <ul class="header__social">
