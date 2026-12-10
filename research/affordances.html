@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+
+    <!--- basic page needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <title>Affordances - Adam Pettinger</title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- mobile specific metas
+    ================================================== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS
+    ================================================== -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/vendor.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- script
+    ================================================== -->
+    <script src="../js/modernizr.js"></script>
+    <script src="../js/site-nav.js"></script>
+
+    <!-- favicons
+    ================================================== -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../images/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+</head>
+
+<body class="ss-bg-white">
+
+    <!-- preloader
+    ================================================== -->
+    <div id="preloader">
+        <div id="loader" class="dots-fade">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <div id="top" class="s-wrap site-wrapper">
+
+        <!-- site header
+        ================================================== -->
+        <header class="s-header header">
+
+            <div class="header__top">
+                <div class="header__logo">
+                    <a class="site-logo" href="../index.html">
+                        <img src="../AP_Logo/ap_logo_white.svg" alt="AP_Logo">
+                    </a>
+                </div>
+            </div> <!-- end header__top -->
+
+            <site-nav></site-nav>
+
+            <!-- menu toggle -->
+            <a href="#0" class="header__menu-toggle">
+                <span>Menu</span>
+            </a>
+
+        </header> <!-- end s-header -->
+
+
+        <!-- site content
+        ================================================== -->
+        <div class="s-content content">
+            <main class="row content__page">
+                
+                <article class="column large-full entry format-standard">
+
+                    <div class="content__page-header entry__header">
+                        <h1 class="display-1 entry__title">
+                            Affordances
+                        </h1>
+                        <iframe src="https://www.youtube.com/embed/3TGl3F_4W_8" title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen style="width:560px; max-width:none; height:560px; display:block;"></iframe>
+                        </div> <!-- end entry__header -->
+                        
+                        <div class="entry__content">
+                        
+                            <p>
+                                I focus on "affordances", which are the idea that an environment offers or affords specific agents possible
+                                actions in an inherently coupled way. For example, a loosely tightened bolt allows my human fingers to turn it,
+                                but a very tight bolt may not. Robotics researchers use affordances to encode robot-environment interactions.
+                                With enough encoded interactions, an autonomous robot could reason about a chain of actions it needs to take to
+                                accomplish a goal at a very high level.
+                            </p>
+                        
+                            <p>
+                                My research is more low level: I want to model generic affordances for contact tasks (opening doors, flipping
+                                switches, turning valves, etc) in a way that is independent of a specific robot or its autonomous manipulation
+                                software. During my PhD, I created a robust framework that maps a contact task's parameters (position, required
+                                motion, required forces) to a manipulator's motion, to plan and execute contact tasks with minimal operator
+                                involvement.
+                            </p>
+
+                    </div> <!-- end entry content -->
+
+                    <div class="entry__pagenav">
+                        <div class="entry__nav">
+                            <div class="entry__prev">
+                                <a href="research.html" rel="prev">
+                                    <span>Back</span>
+                                    Research 
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </article> <!-- end column large-full entry-->
+
+
+                
+            </main>
+
+        </div> <!-- end s-content -->
+
+
+        <!-- footer
+        ================================================== -->
+        <footer class="s-footer footer">
+            <div class="row">
+                <div class="column large-full footer__content">
+                    <div class="footer__copyright">
+                        <span>© Copyright Typerite 2021</span> 
+                        <span>Design by <a href="https://www.styleshout.com/">StyleShout</a></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="go-top">
+                <a class="smoothscroll" title="Back to Top" href="#top"></a>
+            </div>
+        </footer>
+
+    </div> <!-- end s-wrap -->
+
+
+    <!-- Java Script
+    ================================================== -->
+    <script src="../js/jquery-3.2.1.min.js"></script>
+    <script src="../js/plugins.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>

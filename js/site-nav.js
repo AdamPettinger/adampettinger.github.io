@@ -6,7 +6,7 @@ class SiteNav extends HTMLElement {
                 <ul class="header__nav">
                     <li><a href="/index.html" title="">Home</a></li>
                     <li><a href="/page-cv.html" title="">CV</a></li>
-                    <li><a href="/category.html" title="">Research</a></li>
+                    <li><a href="/research/research.html" title="">Research</a></li>
                     <li class="has-children">
                         <a href="#0" title="">Hobbies</a>
                         <ul class="sub-menu">

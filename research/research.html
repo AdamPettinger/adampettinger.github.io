@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+
+    <!--- basic page needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <title>Research - Adam Pettinger</title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- mobile specific metas
+    ================================================== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS
+    ================================================== -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/vendor.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- script
+    ================================================== -->
+    <script src="../js/modernizr.js"></script>
+    <script src="../js/site-nav.js"></script>
+
+    <!-- favicons
+    ================================================== -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../images/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+</head>
+
+<body>
+
+    <!-- preloader
+    ================================================== -->
+    <div id="preloader">
+        <div id="loader" class="dots-fade">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <div id="top" class="s-wrap site-wrapper">
+
+        <!-- site header
+        ================================================== -->
+        <header class="s-header">
+
+            <div class="header__top">
+                <div class="header__logo">
+                    <a class="site-logo" href="../index.html">
+                        <img src="../AP_Logo/ap_logo_white.svg" alt="AP_Logo">
+                    </a>
+                </div>
+            </div> <!-- end header__top -->
+
+            <site-nav></site-nav>
+
+            <!-- menu toggle -->
+            <a href="#0" class="header__menu-toggle">
+                <span>Menu</span>
+            </a>
+
+        </header> <!-- end s-header -->
+
+
+        <!-- site content
+        ================================================== -->
+        <div class="s-content">
+
+            <header class="listing-header">
+                <h1 class="h2">Research</h1>
+                <h1 class="h4">Using Robots to Perform Difficult or Complicated Tasks at Long Distances</h1>
+                <p>
+                    Sending robots places where it is too dangerous or difficult to send a human, to do tasks that humans are incredible at.
+                    And trying to make robots incredible at them too.
+                </p>
+                <iframe src="https://www.youtube.com/embed/5AKIhkXAiO4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width:560px; max-width:none; height:560px; display:block;"></iframe>
+            </header>
+
+            <div class="masonry-wrap">
+
+                <div class="masonry">
+
+                    <div class="grid-sizer"></div>
+
+                    <article class="masonry__brick entry format-standard animate-this">
+
+                        <div class="entry__thumb">
+                             <a href="affordances.html" class="entry__thumb-link">
+                                <img src="../images/thumbs/masonry/affordances_screw.png" alt="">
+                            </a>
+                        </div>
+
+                        <div class="entry__text">
+                            <div class="entry__header">
+                                <h2 class="entry__title"><a href="affordances.html">Affordances</a></h2>
+                            </div>
+                            <div class="entry__excerpt">
+                                <p>
+                                    Using the environment. <a href="remote_tasks.html">Learn more.</a>
+                                </p>
+                            </div>
+                        </div>
+
+                    </article> <!-- end article -->
+
+                    <article class="masonry__brick entry format-standard animate-this">
+
+                        <div class="entry__thumb">
+                             <a href="remote_tasks.html" class="entry__thumb-link">
+                                <img src="../images/thumbs/masonry/remote_ui.png" alt="">
+                            </a>
+                        </div>
+
+                        <div class="entry__text">
+                            <div class="entry__header">
+                                <h2 class="entry__title"><a href="remote_tasks.html">Remote Tasks</a></h2>
+                            </div>
+                            <div class="entry__excerpt">
+                                <p>
+                                    Teleoperating or using supervised-autonomy. <a href="remote_tasks.html">Learn more.</a>
+                                </p>
+                            </div>
+                        </div>
+
+                    </article> <!-- end article -->
+
+                    <article class="masonry__brick entry format-standard animate-this">
+
+                        <div class="entry__thumb">
+                            <img src="../images/thumbs/masonry/research_hebi.png" alt="">
+                        </div>
+
+                        <div class="entry__text">
+                            <div class="entry__header">
+                                <h2 class="entry__title">Compliant Control</h2>
+                            </div>
+                            <div class="entry__excerpt">
+                                <p>
+                                    My Master's project involved using a mechanically compliant manipulator from HEBI. The project was to deploy it on a
+                                    mobile base to an underground ventilation tunnel at a nuclear processing site, where the acidity of the process was
+                                    melting the tunnel's cement walls and the radioactivity meant no human could go in to assess their structural integrity.
+                                    My work involved using compliant control methodologies with the robot's mechanical compliance to perform tasks like
+                                    sample collection, camera positioning, sensor deployment, and potentially onboard maintenance.
+                                </p>
+                            </div>
+                        </div>
+
+                    </article> <!-- end article -->
+
+                    <article class="masonry__brick entry format-standard animate-this">
+
+                        <div class="entry__thumb">
+                            <img src="../images/thumbs/masonry/research_12_dof.png" alt="">
+                        </div>
+
+                        <div class="entry__text">
+                            <div class="entry__header">
+                                <h2 class="entry__title">12 DoF Navigation</h2>
+                            </div>
+                            <div class="entry__excerpt">
+                                <p>
+                                    I worked on the control for a 12 Degree of Freedom mobile base for the tunnel inspection project. The complexity was
+                                    dictated by the difficulty of the terrain in the tunnel. Each of the 4 wheel modules could "drive", "steer", and "lift"
+                                    where each set of wheels could rotate to lift the base up or down. This platform had a number of challenges for its
+                                    control, including potential self-collisions, changing contact modes (1 wheel vs 2 wheels down), wheel slip dynamics,
+                                    and full 3D motion (rotation and translation) possible. I wrote a multimodal controller using instant centers, inverse
+                                    kinematics, and collision checking to enable the robot to drive in interesting ways on level ground as well as position
+                                    the manipulator in 3D and climb obstacles including stairs.
+                                </p>
+                            </div>
+                        </div>
+
+                    </article> <!-- end article -->
+
+                    <article class="masonry__brick entry format-standard animate-this">
+
+                        <div class="entry__thumb">
+                            <img src="../images/thumbs/masonry/research_sample_collection.png" alt="">
+                        </div>
+
+                        <div class="entry__text">
+                            <div class="entry__header">
+                                <h2 class="entry__title">Sample Collection</h2>
+                            </div>
+                            <div class="entry__excerpt">
+                                <p>
+                                    Part of the tunnel inspection project was sample collection. We needed to collect wall scrapings and mud from the
+                                    tunnel, while isolating the samples from each other and shielding them from the human operators recovering the vehicle
+                                    (due to their potential radioactivity). We came up with a tool change system that was passive (no power required),
+                                    light, included a built in camera at the toolpoint, met the isolation requirements, and also provided a place to stow
+                                    the manipulator when not in use.
+                                </p>
+                            </div>
+                        </div>
+
+                    </article> <!-- end article -->
+
+
+                </div> <!-- end masonry -->
+
+            </div> <!-- end masonry-wrap -->
+
+        </div> <!-- end s-content -->
+
+
+        <!-- footer
+        ================================================== -->
+        <footer class="s-footer">
+            <div class="row">
+                <div class="column large-full footer__content">
+                    <div class="footer__copyright">
+                        <span>© Copyright Typerite 2021</span>
+                        <span>Design by <a href="https://www.styleshout.com/">StyleShout</a></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="go-top">
+                <a class="smoothscroll" title="Back to Top" href="#top"></a>
+            </div>
+        </footer>
+
+    </div> <!-- end s-wrap -->
+
+
+    <!-- Java Script
+    ================================================== -->
+    <script src="../js/jquery-3.2.1.min.js"></script>
+    <script src="../js/plugins.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
