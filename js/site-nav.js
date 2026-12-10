@@ -15,7 +15,7 @@ class SiteNav extends HTMLElement {
                         <li><a href="/baking.html">Baking</a></li>
                         </ul>
                     </li>
-                    <li><a href="/category.html" title="">Life</a></li>
+                    <!-- <li><a href="/category.html" title="">Life</a></li> -->
                 </ul> <!-- end header__nav -->
 
                 <ul class="header__social">
@@ -25,12 +25,12 @@ class SiteNav extends HTMLElement {
                         </a>
                     </li>
                     <li class="ss-linkedin">
-                        <a href="https://www.linkedin.com/in/adam-pettinger-24a40092/">
+                        <a href="https://www.linkedin.com/in/adam-pettinger-24a40092/" target="_blank">
                             <span class="screen-reader-text">LinkedIn</span>
                         </a>
                     </li>
                     <li class="ss-github">
-                        <a href="https://github.com/AdamPettinger">
+                        <a href="https://github.com/AdamPettinger" target="_blank">
                             <span class="screen-reader-text">GitHub</span>
                         </a>
                     </li>
