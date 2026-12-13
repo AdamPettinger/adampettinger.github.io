@@ -1,13 +1,6 @@
 # Website
 - Set this pages repo to use pettinger.rocks domain
 - Add content:
-  - Tinkering:
-    - Welded flowers
-    - Fidget letters
-    - Wedding dance?
-    - Workbench
-    - Christina wall art
-    - Laundry shelf
   - Research
     - Add some info about RAD stuff?
     - On break-out pages, add papers and related links using "related articles" template
